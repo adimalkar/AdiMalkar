@@ -75,7 +75,7 @@ Outside of the typical ML stack, I spend time thinking about **AI safety and ali
 <td width="50%" valign="top"><a href="https://github.com/stanfordnlp/dspy/pull/10275"><img align="right" src="https://img.shields.io/badge/%2310275-open-238636?style=flat-square" alt="#10275 open"/></a><b><a href="https://github.com/stanfordnlp/dspy">DSPy</a></b><br>★ 39.3k · Reject the reserved trajectory output name in ReAct at construction time</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/google/adk-python/pull/8119"><img align="right" src="https://img.shields.io/badge/%238119-open-238636?style=flat-square" alt="#8119 open"/></a><b><a href="https://github.com/google/adk-python">adk-python</a></b><br>★ 22.4k · Do not re-persist fast-forwarded outputs on resume</td>
+<td width="50%" valign="top"><a href="https://github.com/google/adk-python/pull/8119"><img align="right" src="https://img.shields.io/badge/%238119-open-238636?style=flat-square" alt="#8119 open"/></a><b><a href="https://github.com/google/adk-python">adk-python</a></b><br>★ 22.5k · Do not re-persist fast-forwarded outputs on resume</td>
 <td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Aopen+repo%3Aplotly%2Fplotly.js"><img align="right" src="https://img.shields.io/badge/2%20PRs-open-238636?style=flat-square" alt="2 PRs open"/></a><b><a href="https://github.com/plotly/plotly.js">plotly.js</a></b><br>★ 18.4k · Account for marker size when picking the hovered WebGL point</td>
 </tr>
 <tr>
