@@ -40,7 +40,7 @@ Outside of the typical ML stack, I spend time thinking about **AI safety and ali
 ## Open Source Contributions
 
 <!-- START_SECTION:contributions -->
-**36 merged** and **23 open** pull requests across 22 projects in 21 organizations — fixes and features in ML infrastructure, compilers, agent frameworks, and evaluation tooling.
+**37 merged** and **24 open** pull requests across 22 projects in 21 organizations — fixes and features in ML infrastructure, compilers, agent frameworks, and evaluation tooling.
 
 <table>
 <tr>
@@ -48,7 +48,7 @@ Outside of the typical ML stack, I spend time thinking about **AI safety and ali
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3Akornia%2Fkornia"><img align="right" src="https://img.shields.io/badge/12%20PRs-merged-8957e5?style=flat-square" alt="12 PRs merged"/></a><b><a href="https://github.com/kornia/kornia">kornia</a></b><br>★ 12.5k · Fixed PatchMix, RandomResizedCrop and rank errors; revived LoFTR CPU tests</td>
-<td width="50%" valign="top"><a href="https://github.com/microsoft/PyRIT/pull/4854"><img align="right" src="https://img.shields.io/badge/%234854-open-238636?style=flat-square" alt="#4854 open"/></a><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3Amicrosoft%2FPyRIT"><img align="right" src="https://img.shields.io/badge/11%20PRs-merged-8957e5?style=flat-square" alt="11 PRs merged"/></a><b><a href="https://github.com/microsoft/PyRIT">PyRIT</a></b><br>★ 5.3k · Let the PUZZLED keyword masker select words with non-ASCII letters</td>
+<td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Aopen+repo%3Amicrosoft%2FPyRIT"><img align="right" src="https://img.shields.io/badge/2%20PRs-open-238636?style=flat-square" alt="2 PRs open"/></a><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3Amicrosoft%2FPyRIT"><img align="right" src="https://img.shields.io/badge/12%20PRs-merged-8957e5?style=flat-square" alt="12 PRs merged"/></a><b><a href="https://github.com/microsoft/PyRIT">PyRIT</a></b><br>★ 5.3k · Let the PUZZLED keyword masker select words with non-ASCII letters</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3Afivetran%2Fgreat_expectations"><img align="right" src="https://img.shields.io/badge/3%20PRs-merged-8957e5?style=flat-square" alt="3 PRs merged"/></a><b><a href="https://github.com/fivetran/great_expectations">Great Expectations</a></b><br>★ 12k · Serialized infinite Decimals instead of raising; type-checked 8 excluded test modules</td>
@@ -60,15 +60,15 @@ Outside of the typical ML stack, I spend time thinking about **AI safety and ali
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/ml-explore/mlx/pull/4907"><img align="right" src="https://img.shields.io/badge/%234907-merged-8957e5?style=flat-square" alt="#4907 merged"/></a><b><a href="https://github.com/ml-explore/mlx">mlx</a></b><br>★ 29.4k · Fix checkpoint backward scheduling for chunked recurrences</td>
-<td width="50%" valign="top"><a href="https://github.com/Arize-ai/phoenix/pull/15683"><img align="right" src="https://img.shields.io/badge/%2315683-merged-8957e5?style=flat-square" alt="#15683 merged"/></a><b><a href="https://github.com/Arize-ai/phoenix">Arize Phoenix</a></b><br>★ 12.5k · Kept Anthropic and Bedrock tool choice and strict settings in the playground and evals</td>
+<td width="50%" valign="top"><a href="https://github.com/Arize-ai/phoenix/pull/15683"><img align="right" src="https://img.shields.io/badge/%2315683-merged-8957e5?style=flat-square" alt="#15683 merged"/></a><b><a href="https://github.com/Arize-ai/phoenix">Arize Phoenix</a></b><br>★ 12.6k · Kept Anthropic and Bedrock tool choice and strict settings in the playground and evals</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Aopen+repo%3Amlc-ai%2Fxgrammar"><img align="right" src="https://img.shields.io/badge/2%20PRs-open-238636?style=flat-square" alt="2 PRs open"/></a><a href="https://github.com/mlc-ai/xgrammar/pull/929"><img align="right" src="https://img.shields.io/badge/%23929-merged-8957e5?style=flat-square" alt="#929 merged"/></a><b><a href="https://github.com/mlc-ai/xgrammar">xgrammar</a></b><br>★ 2k · Resolved JSON Schema references through array indices for structured generation</td>
-<td width="50%" valign="top"><a href="https://github.com/NousResearch/hermes-agent/pull/132669"><img align="right" src="https://img.shields.io/badge/%23132669-open-238636?style=flat-square" alt="#132669 open"/></a><b><a href="https://github.com/NousResearch/hermes-agent">hermes-agent</a></b><br>★ 268k · Show saved working directories in CLI session lists</td>
+<td width="50%" valign="top"><a href="https://github.com/NousResearch/hermes-agent/pull/132669"><img align="right" src="https://img.shields.io/badge/%23132669-open-238636?style=flat-square" alt="#132669 open"/></a><b><a href="https://github.com/NousResearch/hermes-agent">hermes-agent</a></b><br>★ 269k · Show saved working directories in CLI session lists</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/browser-use/browser-use/pull/6023"><img align="right" src="https://img.shields.io/badge/%236023-open-238636?style=flat-square" alt="#6023 open"/></a><b><a href="https://github.com/browser-use/browser-use">browser-use</a></b><br>★ 123k · Accept X | None annotations on special action parameters</td>
-<td width="50%" valign="top"><a href="https://github.com/vllm-project/vllm/pull/58879"><img align="right" src="https://img.shields.io/badge/%2358879-open-238636?style=flat-square" alt="#58879 open"/></a><b><a href="https://github.com/vllm-project/vllm">vLLM</a></b><br>★ 98.2k · Use the original context length for the mRoPE YaRN correction range</td>
+<td width="50%" valign="top"><a href="https://github.com/vllm-project/vllm/pull/58879"><img align="right" src="https://img.shields.io/badge/%2358879-open-238636?style=flat-square" alt="#58879 open"/></a><b><a href="https://github.com/vllm-project/vllm">vLLM</a></b><br>★ 98.3k · Use the original context length for the mRoPE YaRN correction range</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/docling-project/docling/pull/5465"><img align="right" src="https://img.shields.io/badge/%235465-open-238636?style=flat-square" alt="#5465 open"/></a><b><a href="https://github.com/docling-project/docling">docling</a></b><br>★ 71.5k · Read the HTML body of .msg files from the RTF body and add prefer_html</td>
@@ -76,7 +76,7 @@ Outside of the typical ML stack, I spend time thinking about **AI safety and ali
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/stanfordnlp/dspy/pull/10275"><img align="right" src="https://img.shields.io/badge/%2310275-open-238636?style=flat-square" alt="#10275 open"/></a><b><a href="https://github.com/stanfordnlp/dspy">DSPy</a></b><br>★ 39.4k · Reject the reserved trajectory output name in ReAct at construction time</td>
-<td width="50%" valign="top"><a href="https://github.com/google/adk-python/pull/8119"><img align="right" src="https://img.shields.io/badge/%238119-open-238636?style=flat-square" alt="#8119 open"/></a><b><a href="https://github.com/google/adk-python">adk-python</a></b><br>★ 22.5k · Do not re-persist fast-forwarded outputs on resume</td>
+<td width="50%" valign="top"><a href="https://github.com/google/adk-python/pull/8119"><img align="right" src="https://img.shields.io/badge/%238119-open-238636?style=flat-square" alt="#8119 open"/></a><b><a href="https://github.com/google/adk-python">adk-python</a></b><br>★ 22.6k · Do not re-persist fast-forwarded outputs on resume</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/huggingface/sentence-transformers/pull/4519"><img align="right" src="https://img.shields.io/badge/%234519-open-238636?style=flat-square" alt="#4519 open"/></a><b><a href="https://github.com/huggingface/sentence-transformers">sentence-transformers</a></b><br>★ 19.3k · Keep every token when token embeddings come without an attention mask</td>
@@ -91,7 +91,7 @@ Outside of the typical ML stack, I spend time thinking about **AI safety and ali
 <td width="50%" valign="top"><a href="https://github.com/NVIDIA/Model-Optimizer/pull/3557"><img align="right" src="https://img.shields.io/badge/%233557-open-238636?style=flat-square" alt="#3557 open"/></a><b><a href="https://github.com/NVIDIA/Model-Optimizer">Model-Optimizer</a></b><br>★ 5.7k · Reject tvd_ce weights that zero or blow up the loss</td>
 </tr>
 <tr>
-<td colspan="2" align="center"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged"><img src="https://img.shields.io/badge/GitHub-All_36_merged_open_source_PRs-238636?style=for-the-badge&logo=github&logoColor=white" alt="All merged open source PRs" /></a></td>
+<td colspan="2" align="center"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged"><img src="https://img.shields.io/badge/GitHub-All_37_merged_open_source_PRs-238636?style=for-the-badge&logo=github&logoColor=white" alt="All merged open source PRs" /></a></td>
 </tr>
 </table>
 <!-- END_SECTION:contributions -->
