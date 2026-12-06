@@ -39,19 +39,6 @@ CURATED_IMPACTS = {
     'microsoft/onnxruntime': 'Reconnect the producer edge when `DivMulFusion` substitutes the Mul\'s input',
 }
 
-DISPLAY_NAMES = {
-    'NVIDIA/numba-cuda-mlir': 'numba-cuda-mlir',
-    'fivetran/great_expectations': 'Great Expectations',
-    'microsoft/onnxruntime': 'ONNX Runtime',
-    'microsoft/PyRIT': 'PyRIT',
-    'stanfordnlp/dspy': 'DSPy',
-    'Arize-ai/phoenix': 'Arize Phoenix',
-    'crewAIInc/crewAI': 'CrewAI',
-    'mlc-ai/xgrammar': 'xgrammar',
-    'langchain-ai/langchainjs': 'LangChain.js',
-    'vllm-project/vllm': 'vLLM',
-}
-
 # Fallback descriptions are cut to this many characters.
 MAX_IMPACT_CHARS = 90
 
@@ -298,10 +285,9 @@ def build_section(nodes, chip_dir):
 
     cards = []
     for repo_name, prs in sorted(repos.items(), key=sort_key):
-        disp_name = html.escape(DISPLAY_NAMES.get(repo_name, repo_name.split('/')[1]))
         cards.append(
             f'<td width="50%" valign="top">{state_tags(repo_name, prs)}'
-            f'<b><a href="https://github.com/{repo_name}">{disp_name}</a></b><br>'
+            f'<b><a href="https://github.com/{repo_name}">{html.escape(repo_name)}</a></b><br>'
             f'★ {format_stars(stars(prs))} · {impact_for(repo_name, prs)}</td>'
         )
 
