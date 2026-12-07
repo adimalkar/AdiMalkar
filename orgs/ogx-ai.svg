@@ -1,0 +1,11 @@
+<!-- avatar=https://avatars.githubusercontent.com/u/272781975?v=4 width=163 template=42b3fd4d37d1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="163" height="32" viewBox="0 0 163 32">
+<style>
+.bg{fill:#f6f8fa;stroke:#d0d7de}.name{fill:#1f2328}
+@media (prefers-color-scheme: dark){.bg{fill:#161b22;stroke:#30363d}.name{fill:#e6edf3}}
+</style>
+<clipPath id="avatar"><rect x="8" y="6" width="20" height="20" rx="4"/></clipPath>
+<rect class="bg" x="0.5" y="0.5" width="162" height="31" rx="6"/>
+<image x="8" y="6" width="20" height="20" clip-path="url(#avatar)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAIAAAADnC86AAAD+klEQVR4nOyXb0wTZxzHn6PXihtcM1jLH6GI4OICFgFLyiIMo2ZxW4ZjAxGCf1Y2yHSObLhlDM0Sq9lU9IUTKqwsGyaLF19MhVwUsimasSUbTajLcDJRiXPRCcgotL1eb8H6u6PH1fY6O9/08/Di+X1/JZ/cw/M8XHGWZdHjIAImYXGoxThMpDHmdLZdG3Ej1pCiUc1TQCwBLIjNddfpfKN/YHhqGiGUHBnZnqONi5wHzZAt9R2Hs7rf6rEihEbsdoNl4C+7HfqhEY86nW9ZrH9MTUEwM25M26st1tsOBwQhEB8aGhZYOff+K1e58tGLbQwDUyE2l8/WIxC/s2hhjFwOFY8Sx+vSF0IVAnHqk0+0Lst8yttN4HjLssxnoqIgCNlxGpq0VVusozTtsbZlL302Wpp1ZrCBcfr0mZUri0tKNl2+PMSy7O//TNZYrG/2D/x6b4Jl2aHbd9YeMWV/uv+bn3+B3/BDQE/c2Xlm+/aPmPs7S61WkaQ5NTUFmuj66NiLzUdHxsdn/nIY1rz+9YrludD8D0t98iRVV9fgdrshQLGxMSRpTk9fhBC6+vfdtc1Hb01MQBNhCH1e9lpVng6CoMQU1bN16wfMnFMUF6c+ceJLGRH1whHTjbFxwSmKwLDWDWVlOdkQSBcXFb0yPHwdKi82b96A8rIOfX8eAi8SlcTgzgaopB+n+HgVTIXEx6sTlARUQhIIn62AxAcO7E5KSoSKZ9WqQoOhqjpfv067FDKeBIL4oqIcqqDESUmJJNkucK9e/bzJdFChkOMyWXtl+atZXu4EgqDerklTPQ1BUGKEUHR01L59nyQnL+CetaWlSaF4cHnhMpm5onydNvN+hRYolaaXX4rB/b9f+Nlcvb19tbXv2WxThYXPZWQsUaliN25cL59zXbsYxtz305/j965R353rPDt/fuThw5+tWVMEfTHgJhGht/eHxYt1Go3W87Nt24cuFwNNIQzjrq/fxX04LS23u/scNEXwudQXLvQZDO86Zv17P3WK2rFjF8PwNwmH2802NhpJ8lsIEE3TtbXv9/Scl7bUly79VlKyabaVo6qqzGj8GKoH7NlzsLX1K6h45HL58ePm3NwsCPxtLorqEbUihLq6umHK09V1FqZe0DTtqyUu1uuXYxgGlRc6XXaAoWfk5+skiAsK8o3GhrnuvLycpqbdUPHs3btzxQo9VDyNjfU+9zbsMhE6Okhul2o02uLiyslJGzSFTE/bS0u3zP58W9vX0BTBz4vAsWNkSkqWRqMtLd3yECvnrqysAWsHl4sOPxcIQmhw8MrNm7cKCvQKhf+vKjRNX7z4o1qtyshYApmU4/Q/EPGwZlgcFofFUsT/DgDkeLdDWoaxXQAAAABJRU5ErkJggg=="/>
+<text class="name" x="36" y="21" textLength="55" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" font-weight="600">@ogx-ai</text>
+</svg>
