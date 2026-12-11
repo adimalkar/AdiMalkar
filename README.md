@@ -1,9 +1,9 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&center=true&vCenter=true&multiline=true&width=700&height=80&lines=%3E_+Aditya+Malkar;Data+Scientist+%7C+ML+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&center=true&vCenter=true&multiline=true&width=700&height=80&lines=%3E_+Aditya+Malkar;Software+Development+Engineer" alt="Typing SVG" />
 </h1>
 
 <p align="center">
-  <em>Building autonomous AI systems &amp; high-performance data pipelines.</em>
+  <em>Distributed backend services &amp; open-source AI tooling — FastAPI · PostgreSQL · Kafka · Redis · LLMs</em>
 </p>
 
 <p align="center">
@@ -16,11 +16,55 @@
 
 ## About Me
 
-I'm Aditya — a Data Scientist and ML Engineer currently finishing my **M.S. in Data Science at Stevens Institute of Technology** in Hoboken, NJ. I got into this field because I genuinely enjoy the process of taking messy, real-world problems and turning them into something a model can reason about.
+I'm Aditya — a **Software Development Engineer** building distributed services with **FastAPI, PostgreSQL, Apache Kafka, and Redis**. I hold an **M.S. in Data Science (ML & AI) from Stevens Institute of Technology** and I'm an **AWS Certified AI Practitioner and ML Engineer – Associate**.
 
-Most of my work revolves around **LLM-driven autonomous systems** and **scalable data pipelines**. I've built things like multi-agent RAG systems that orchestrate specialized LLM workers, browser extensions that have to fight through Shadow DOM and framework-level restrictions to automate form filling, and speech-to-speech translation pipelines where every millisecond of latency matters. I care a lot about writing code that actually ships — not just notebooks that run once.
+I'm currently a **Software Developer Intern at KeelWorks Foundation (AI Labs)**, building a retrieval-grounded knowledge assistant. I like diagnosing failures in production and mature codebases through metrics, regression tests, and CI — which is how I've landed **40+ merged upstream PRs** in projects like SQLFluff, Arize Phoenix, Great Expectations, PyRIT, and kornia. On my own time I build open-source tools that make LLMs cheaper to run, agent actions verifiable, and RAG answers traceable.
 
-Outside of the typical ML stack, I spend time thinking about **AI safety and alignment**. I find the challenge of getting deterministic, trustworthy behavior out of probabilistic models genuinely interesting, not just as an academic question but as something that matters the moment you put a model in front of real users. I'm also an **AWS Certified AI Practitioner** and **ML Engineer**, which keeps me grounded in how these systems run at scale in production.
+Open to software engineering roles and relocation.
+
+<br>
+
+## Highlights
+
+Three open-source projects I actively build and maintain. **If you like them or find them useful, please give them a ⭐** — it helps more people discover them.
+
+### 💸 [QuantServe](https://github.com/adimalkar/quantserve) — cut your LLM bill 60–90% without breaking your app
+<a href="https://github.com/adimalkar/quantserve"><img src="https://img.shields.io/github/stars/adimalkar/quantserve?style=social" alt="Star QuantServe"/></a> <a href="https://pypi.org/project/quantserve/"><img src="https://img.shields.io/pypi/v/quantserve?style=flat-square&color=3776AB&logo=pypi&logoColor=white" alt="PyPI"/></a> <img src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square" alt="MIT"/>
+
+Drop-in shadow proxy for the OpenAI & Anthropic APIs. Point your base URL at it and it mirrors real traffic to cheaper or self-hosted models (DeepSeek, Groq, GPT-4o-mini, Ollama, vLLM) with **zero added latency**, then shows exactly where they would break your JSON schemas or tool calls — and how much you would save. Ships with a diff Studio UI, a one-line Python SDK, and an MCP server.
+
+```bash
+uvx quantserve --demo   # 30-second demo, no API keys needed
+```
+
+### 🔐 [ReproGate](https://github.com/adimalkar/mcp-repro-gate) — approvals for AI agent actions that can't be replayed
+<a href="https://github.com/adimalkar/mcp-repro-gate"><img src="https://img.shields.io/github/stars/adimalkar/mcp-repro-gate?style=social" alt="Star ReproGate"/></a> <img src="https://img.shields.io/badge/TypeScript-MCP-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript MCP"/> <img src="https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square" alt="Apache-2.0"/>
+
+An action-contract layer for MCP tool execution. Every approval is bound to the exact tool, schema, arguments, and workspace state with **one-use capability tokens** — change a single argument and the old approval is void. Each execution leaves a **signed, hash-chained receipt** you can audit later.
+
+```bash
+git clone https://github.com/adimalkar/mcp-repro-gate && cd mcp-repro-gate
+npm install && npm run demo
+```
+
+### 📑 [Termnova](https://github.com/adimalkar/termnova) — contract Q&A where every answer cites its source clause
+<a href="https://github.com/adimalkar/termnova"><img src="https://img.shields.io/github/stars/adimalkar/termnova?style=social" alt="Star Termnova"/></a> <a href="https://termnova.onrender.com"><img src="https://img.shields.io/badge/live%20demo-termnova.onrender.com-00C7B7?style=flat-square&logo=render&logoColor=white" alt="Live demo"/></a> <img src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square" alt="MIT"/>
+
+AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreSQL full-text fused with RRF, cross-encoder re-ranking), a **LangGraph** agent workflow with self-correcting query rewrites, Celery ingestion, and OpenTelemetry tracing. Answers link back to the document, page, and clause they came from.
+
+<p align="center"><b>⭐ Like what you see? Please star <a href="https://github.com/adimalkar/quantserve">QuantServe</a>, <a href="https://github.com/adimalkar/mcp-repro-gate">ReproGate</a>, and <a href="https://github.com/adimalkar/termnova">Termnova</a> — and issues, ideas, and PRs are always welcome.</b></p>
+
+<details>
+<summary><b>More highlights</b> — Databricks hackathon win, real-time speech translation, distributed medical vision</summary>
+<br>
+
+**🏆 Multimodal Fraud Detector (FraudSight AI) — 1st place, Databricks Hackathon.** A Vision-Critic multi-model jury for insurance-claim fraud: OpenCV forensic analysis kept separate from LLM reasoning, with weighted risk scoring across video, images, and transaction metadata.
+
+**⚡ Real-Time Speech-to-Speech Translation.** Producer-consumer pipeline across Whisper (ASR), MarianMT (translation), and Meta MMS (TTS); `<3ms` voice-activity detection with Silero VAD and sub-3s end-to-end latency.
+
+**🔬 Distributed Medical Vision (Diabetic Retinopathy).** PySpark / Spark ML preprocessing of fundus images on GCP, with PyTorch models and CLAHE contrast enhancement to grade retinopathy severity.
+
+</details>
 
 <br>
 
@@ -28,12 +72,12 @@ Outside of the typical ML stack, I spend time thinking about **AI safety and ali
 
 | Project | Description |
 |:--------|:------------|
-| **[Termnova](https://github.com/adimalkar/termnova)** · [*live demo*](https://termnova.onrender.com) | Production-grade AI contract intelligence platform with hybrid RAG (dense vector + BM25 reranking), LangGraph multi-agent orchestration, OpenTelemetry distributed tracing, Celery async queues, and hallucination guardrails. |
+| **[QuantServe](https://github.com/adimalkar/quantserve)** | Shadow-test cheaper or self-hosted LLMs on your real traffic before you switch — drop-in OpenAI & Anthropic proxy, canary routing, diff Studio UI, SDK, and MCP server. |
+| **[ReproGate](https://github.com/adimalkar/mcp-repro-gate)** | Action-contract layer for MCP tool execution — one-use approvals bound to the exact tool, schema, arguments, and workspace state, plus signed execution receipts. |
+| **[Termnova](https://github.com/adimalkar/termnova)** · [*live demo*](https://termnova.onrender.com) | AI contract intelligence with hybrid RAG (pgvector + full-text via RRF, re-ranking), LangGraph agents, OpenTelemetry tracing, Celery queues, and source-linked answers. |
 | **[Cadence](https://github.com/adimalkar/cadence-ci)** | Open-source CI intelligence for GitHub Actions — analyzes build history over the plain GitHub API, quantifies wasted runtime and dollar costs, and automatically opens the PR that fixes it with zero configuration. |
 | **[Multimodal Fraud Detector](https://github.com/adimalkar/multimodal-fraud-detector)** · [*live demo*](https://frontend-adimalkars-projects.vercel.app) | Multi-agent AI pipeline detecting generative-AI fraud in insurance claims across images, PDFs, and video. Employs a "Jury System" of Qwen-VL forensic vision analysis paired with DeepSeek-R1 / Qwen / GLM critic agents with majority voting. |
-| **[QuantServe](https://github.com/adimalkar/quantserve)** | Hardware-aware LLM deployment optimizer & inference systems engine — surrogate latency/VRAM models predicting TTFT and TPOT, custom Triton fused W4A16 dequant kernels, and automated Docker / Kubernetes manifest export. |
 | **[Supplier Intelligence Platform](https://github.com/adimalkar/supplier-intelligence-platform)** | Real-time supplier intelligence & quality monitoring engine — agentic AI root-cause analysis, edge computer vision defect detection (YOLOv8), and distributed Kafka/Airflow data streaming pipelines. |
-| **[ReproGate](https://github.com/adimalkar/mcp-repro-gate)** | Action-contract layer for MCP tool execution — binds every approval to the exact tool, schema, arguments, and workspace state with one-use capability tokens, and emits signed execution receipts anyone can verify, so a changed action can never reuse an old approval. |
 
 <br>
 
@@ -115,6 +159,8 @@ Outside of the typical ML stack, I spend time thinking about **AI safety and ali
     <td>
       <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python"/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"/>
       <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
@@ -128,6 +174,7 @@ Outside of the typical ML stack, I spend time thinking about **AI safety and ali
       <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
       <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
       <img src="https://img.shields.io/badge/LangChain-121212?style=flat-square&logo=chainlink&logoColor=white" alt="LangChain"/>
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph"/>
       <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
       <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
@@ -141,15 +188,20 @@ Outside of the typical ML stack, I spend time thinking about **AI safety and ali
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+      <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white" alt="gRPC"/>
     </td>
   </tr>
   <tr>
     <td><b>Data</b></td>
     <td>
       <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/TimescaleDB-FDB515?style=flat-square&logo=timescale&logoColor=black" alt="TimescaleDB"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
       <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
       <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery"/>
+      <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka"/>
+      <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow"/>
     </td>
   </tr>
   <tr>
@@ -161,26 +213,12 @@ Outside of the typical ML stack, I spend time thinking about **AI safety and ali
       <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
       <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
       <img src="https://img.shields.io/badge/OpenTelemetry-F54C00?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry"/>
+      <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"/>
+      <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"/>
       <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
     </td>
   </tr>
 </table>
-
-<br>
-
-## Highlights
-
-### 📄 Termnova — *AI Contract Intelligence Platform*
-Engineered an enterprise-grade contract analysis platform utilizing **LangGraph multi-agent orchestration** and **Hybrid RAG** (dense vector embeddings combined with sparse BM25 reranking). Implemented asynchronous ingestion queues with Celery, end-to-end distributed tracing via **OpenTelemetry**, and strict quantitative RAG evaluation metrics (`faithfulness`, `context precision`, `hallucination scoring`) to audit complex legal agreements with deterministic precision.
-
-### 🏆 Multimodal Fraud Detector (FraudSight AI) — *Hackathon Winner*
-Won 1st place in a Databricks Hackathon by designing a **Vision-Critic multi-model jury architecture** for insurance claim fraud detection. Visual forensic analysis (OpenCV keyframe extraction and metadata artifact detection) was strictly decoupled from logical LLM deduction to eliminate decision contamination. Built weighted heuristic risk-scoring models that evaluate cross-modal signals across video, images, and transaction metadata.
-
-### ⚡ Low-Latency Real-Time Speech-to-Speech Translation
-Architected a concurrent, low-latency audio translation pipeline using a producer-consumer threaded design across **Whisper (ASR)**, **MarianMT (Neural Translation)**, and **Meta MMS (TTS)**. Achieved `<3ms` Voice Activity Detection latency with Silero VAD, sub-3s end-to-end latency, and dynamic gain-normalization filters to eliminate background static.
-
-### 🔬 Distributed Medical Vision (`Diabetic Retinopathy Classification`)
-Developed a distributed medical computer vision pipeline on **Google Cloud Platform (GCP)** leveraging **PySpark and Spark ML** for large-scale fundus image preprocessing. Applied PyTorch deep neural networks with custom **CLAHE (Contrast Limited Adaptive Histogram Equalization)** contrast-enhancement algorithms to classify diabetic retinopathy severity while preserving critical microvascular pathology.
 
 <br>
 
@@ -208,7 +246,7 @@ Developed a distributed medical computer vision pipeline on **Google Cloud Platf
 </p>
 
 <p align="center">
-  <img src="https://gh-readme-activity-graph.vercel.app/graph?username=adimalkar&theme=react-dark&hide_border=true&area=true" width="100%" alt="Aditya's GitHub Activity Graph" />
+  <img src="https://gh-readme-activity-graph.vercel.app/graph?username=adimalkar&theme=react-dark&hide_border=true&area=true&days=60&custom_title=Contributions%20in%20the%20Last%2060%20Days" width="100%" alt="Aditya's GitHub Activity Graph" />
 </p>
 
 <br>
@@ -217,4 +255,6 @@ Developed a distributed medical computer vision pipeline on **Google Cloud Platf
   <i>"In God we trust, all others must bring data." — W. Edwards Deming</i>
   <br><br>
   <a href="https://www.adityamalkar.com"><b>adityamalkar.com</b></a>
+  <!-- Profile view counter, hidden for now. To show it: change style=pixel to style=flat-square and add <br><br> before it. -->
+  <img src="https://komarev.com/ghpvc/?username=adimalkar&label=Profile+views&color=1F6FEB&style=pixel" alt=""/>
 </div>
