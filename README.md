@@ -84,7 +84,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 ## Open Source Contributions
 
 <!-- START_SECTION:contributions -->
-**47 merged** and **23 open** pull requests across 30 projects in 26 organizations — fixes and features in ML infrastructure, compilers, agent frameworks, and evaluation tooling.
+**47 merged** and **25 open** pull requests across 31 projects in 26 organizations — fixes and features in ML infrastructure, compilers, agent frameworks, and evaluation tooling.
 
 <table>
 <tr>
@@ -116,7 +116,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/NousResearch/hermes-agent/pull/132669"><img align="right" src="https://img.shields.io/badge/%23132669-open-238636?style=flat-square" alt="#132669 open"/></a><b><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></b><br>★ 274k · Show saved working directories in CLI session lists</td>
-<td width="50%" valign="top"><a href="https://github.com/punkpeye/awesome-mcp-servers/pull/22436"><img align="right" src="https://img.shields.io/badge/%2322436-open-238636?style=flat-square" alt="#22436 open"/></a><b><a href="https://github.com/punkpeye/awesome-mcp-servers">punkpeye/awesome-mcp-servers</a></b><br>★ 99.3k · Add adimalkar/quantserve MCP server under Monitoring</td>
+<td width="50%" valign="top"><a href="https://github.com/punkpeye/awesome-mcp-servers/pull/22436"><img align="right" src="https://img.shields.io/badge/%2322436-open-238636?style=flat-square" alt="#22436 open"/></a><b><a href="https://github.com/punkpeye/awesome-mcp-servers">punkpeye/awesome-mcp-servers</a></b><br>★ 99.4k · Add adimalkar/quantserve MCP server under Monitoring</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/vllm-project/vllm/pull/58879"><img align="right" src="https://img.shields.io/badge/%2358879-open-238636?style=flat-square" alt="#58879 open"/></a><b><a href="https://github.com/vllm-project/vllm">vllm-project/vllm</a></b><br>★ 99.1k · Use the original context length for the mRoPE YaRN correction range</td>
@@ -135,7 +135,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/cockpit-project/cockpit/pull/23917"><img align="right" src="https://img.shields.io/badge/%2323917-open-238636?style=flat-square" alt="#23917 open"/></a><b><a href="https://github.com/cockpit-project/cockpit">cockpit-project/cockpit</a></b><br>★ 15.5k · Bridge: Close all subprocess pipes when closing the transport</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/apache/tvm/pull/21229"><img align="right" src="https://img.shields.io/badge/%2321229-open-238636?style=flat-square" alt="#21229 open"/></a><b><a href="https://github.com/apache/tvm">apache/tvm</a></b><br>★ 14k · Support the standard ai.onnx Attention operator</td>
+<td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Aopen+repo%3Aapache%2Ftvm"><img align="right" src="https://img.shields.io/badge/2%20PRs-open-238636?style=flat-square" alt="2 PRs open"/></a><b><a href="https://github.com/apache/tvm">apache/tvm</a></b><br>★ 14k · Test bfloat16 Clip with NaN bounds</td>
 <td width="50%" valign="top"><a href="https://github.com/Jguer/yay/pull/3020"><img align="right" src="https://img.shields.io/badge/%233020-open-238636?style=flat-square" alt="#3020 open"/></a><b><a href="https://github.com/Jguer/yay">Jguer/yay</a></b><br>★ 13.9k · Pass --ignorearch only for bases the user accepted</td>
 </tr>
 <tr>
@@ -148,10 +148,11 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/kornia/kornia-rs/pull/1727"><img align="right" src="https://img.shields.io/badge/%231727-open-238636?style=flat-square" alt="#1727 open"/></a><b><a href="https://github.com/kornia/kornia-rs">kornia/kornia-rs</a></b><br>★ 778 · Apply_colormap_u8 in cuda-oxide, NVRTC fallback</td>
-<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 220 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
+<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 221 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
 </tr>
 <tr>
-<td colspan="2" align="center"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged"><img src="https://img.shields.io/badge/GitHub-All_47_merged_open_source_PRs-238636?style=for-the-badge&logo=github&logoColor=white" alt="All merged open source PRs" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/apache/tvm-tirx/pull/293"><img align="right" src="https://img.shields.io/badge/%23293-open-238636?style=flat-square" alt="#293 open"/></a><b><a href="https://github.com/apache/tvm-tirx">apache/tvm-tirx</a></b><br>★ 135 · Support bfloat16 in isinf and isfinite</td>
+<td width="50%" align="center"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged"><img src="https://img.shields.io/badge/GitHub-All_47_merged_open_source_PRs-238636?style=for-the-badge&logo=github&logoColor=white" alt="All merged open source PRs" /></a></td>
 </tr>
 </table>
 <!-- END_SECTION:contributions -->
