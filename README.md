@@ -112,7 +112,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/cupy/cupy/pull/10558"><img align="right" src="https://img.shields.io/badge/%2310558-open-238636?style=flat-square" alt="#10558 open"/></a><a href="https://github.com/cupy/cupy/pull/10469"><img align="right" src="https://img.shields.io/badge/%2310469-merged-8957e5?style=flat-square" alt="#10469 merged"/></a><b><a href="https://github.com/cupy/cupy">cupy/cupy</a></b><br>★ 12.5k · Return query_ball_point results in the shape of the query points</td>
-<td width="50%" valign="top"><a href="https://github.com/TensorBlock/awesome-mcp-servers/pull/8843"><img align="right" src="https://img.shields.io/badge/%238843-merged-8957e5?style=flat-square" alt="#8843 merged"/></a><b><a href="https://github.com/TensorBlock/awesome-mcp-servers">TensorBlock/awesome-mcp-servers</a></b><br>★ 1.4k · Add QuantServe MCP server (LLM shadow testing &amp; diff parity)</td>
+<td width="50%" valign="top"><a href="https://github.com/TensorBlock/awesome-mcp-servers/pull/8843"><img align="right" src="https://img.shields.io/badge/%238843-merged-8957e5?style=flat-square" alt="#8843 merged"/></a><b><a href="https://github.com/TensorBlock/awesome-mcp-servers">TensorBlock/awesome-mcp-servers</a></b><br>★ 1.5k · Add QuantServe MCP server (LLM shadow testing &amp; diff parity)</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/NousResearch/hermes-agent/pull/132669"><img align="right" src="https://img.shields.io/badge/%23132669-open-238636?style=flat-square" alt="#132669 open"/></a><b><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></b><br>★ 275k · Show saved working directories in CLI session lists</td>
@@ -148,7 +148,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/kornia/kornia-rs/pull/1727"><img align="right" src="https://img.shields.io/badge/%231727-open-238636?style=flat-square" alt="#1727 open"/></a><b><a href="https://github.com/kornia/kornia-rs">kornia/kornia-rs</a></b><br>★ 779 · Apply_colormap_u8 in cuda-oxide, NVRTC fallback</td>
-<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 230 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
+<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 233 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/apache/tvm-tirx/pull/293"><img align="right" src="https://img.shields.io/badge/%23293-open-238636?style=flat-square" alt="#293 open"/></a><b><a href="https://github.com/apache/tvm-tirx">apache/tvm-tirx</a></b><br>★ 135 · Support bfloat16 in isinf and isfinite</td>
