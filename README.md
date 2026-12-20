@@ -148,7 +148,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/kornia/kornia-rs/pull/1727"><img align="right" src="https://img.shields.io/badge/%231727-open-238636?style=flat-square" alt="#1727 open"/></a><b><a href="https://github.com/kornia/kornia-rs">kornia/kornia-rs</a></b><br>★ 779 · Apply_colormap_u8 in cuda-oxide, NVRTC fallback</td>
-<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 228 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
+<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 230 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/apache/tvm-tirx/pull/293"><img align="right" src="https://img.shields.io/badge/%23293-open-238636?style=flat-square" alt="#293 open"/></a><b><a href="https://github.com/apache/tvm-tirx">apache/tvm-tirx</a></b><br>★ 135 · Support bfloat16 in isinf and isfinite</td>
