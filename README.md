@@ -108,7 +108,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/huggingface/sentence-transformers/pull/4519"><img align="right" src="https://img.shields.io/badge/%234519-merged-8957e5?style=flat-square" alt="#4519 merged"/></a><b><a href="https://github.com/huggingface/sentence-transformers">huggingface/sentence-transformers</a></b><br>★ 19.4k · Keep every token when token embeddings come without an attention mask</td>
-<td width="50%" valign="top"><a href="https://github.com/Arize-ai/phoenix/pull/15683"><img align="right" src="https://img.shields.io/badge/%2315683-merged-8957e5?style=flat-square" alt="#15683 merged"/></a><b><a href="https://github.com/Arize-ai/phoenix">Arize-ai/phoenix</a></b><br>★ 12.7k · Kept Anthropic and Bedrock tool choice and strict settings in the playground and evals</td>
+<td width="50%" valign="top"><a href="https://github.com/Arize-ai/phoenix/pull/15683"><img align="right" src="https://img.shields.io/badge/%2315683-merged-8957e5?style=flat-square" alt="#15683 merged"/></a><b><a href="https://github.com/Arize-ai/phoenix">Arize-ai/phoenix</a></b><br>★ 12.8k · Kept Anthropic and Bedrock tool choice and strict settings in the playground and evals</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/cupy/cupy/pull/10558"><img align="right" src="https://img.shields.io/badge/%2310558-open-238636?style=flat-square" alt="#10558 open"/></a><a href="https://github.com/cupy/cupy/pull/10469"><img align="right" src="https://img.shields.io/badge/%2310469-merged-8957e5?style=flat-square" alt="#10469 merged"/></a><b><a href="https://github.com/cupy/cupy">cupy/cupy</a></b><br>★ 12.5k · Return query_ball_point results in the shape of the query points</td>
@@ -116,11 +116,11 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/NousResearch/hermes-agent/pull/132669"><img align="right" src="https://img.shields.io/badge/%23132669-open-238636?style=flat-square" alt="#132669 open"/></a><b><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></b><br>★ 275k · Show saved working directories in CLI session lists</td>
-<td width="50%" valign="top"><a href="https://github.com/punkpeye/awesome-mcp-servers/pull/22436"><img align="right" src="https://img.shields.io/badge/%2322436-open-238636?style=flat-square" alt="#22436 open"/></a><b><a href="https://github.com/punkpeye/awesome-mcp-servers">punkpeye/awesome-mcp-servers</a></b><br>★ 99.4k · Add adimalkar/quantserve MCP server under Monitoring</td>
+<td width="50%" valign="top"><a href="https://github.com/punkpeye/awesome-mcp-servers/pull/22436"><img align="right" src="https://img.shields.io/badge/%2322436-open-238636?style=flat-square" alt="#22436 open"/></a><b><a href="https://github.com/punkpeye/awesome-mcp-servers">punkpeye/awesome-mcp-servers</a></b><br>★ 99.5k · Add adimalkar/quantserve MCP server under Monitoring</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/vllm-project/vllm/pull/58879"><img align="right" src="https://img.shields.io/badge/%2358879-open-238636?style=flat-square" alt="#58879 open"/></a><b><a href="https://github.com/vllm-project/vllm">vllm-project/vllm</a></b><br>★ 99.3k · Use the original context length for the mRoPE YaRN correction range</td>
-<td width="50%" valign="top"><a href="https://github.com/docling-project/docling/pull/5465"><img align="right" src="https://img.shields.io/badge/%235465-open-238636?style=flat-square" alt="#5465 open"/></a><b><a href="https://github.com/docling-project/docling">docling-project/docling</a></b><br>★ 72.2k · Read the HTML body of .msg files from the RTF body and add prefer_html</td>
+<td width="50%" valign="top"><a href="https://github.com/docling-project/docling/pull/5465"><img align="right" src="https://img.shields.io/badge/%235465-open-238636?style=flat-square" alt="#5465 open"/></a><b><a href="https://github.com/docling-project/docling">docling-project/docling</a></b><br>★ 72.3k · Read the HTML body of .msg files from the RTF body and add prefer_html</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/ray-project/ray/pull/69098"><img align="right" src="https://img.shields.io/badge/%2369098-open-238636?style=flat-square" alt="#69098 open"/></a><b><a href="https://github.com/ray-project/ray">ray-project/ray</a></b><br>★ 44.6k · Add runtime context ID queries to the C++ API</td>
@@ -143,7 +143,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/tensorchord/Awesome-LLMOps/pull/1409"><img align="right" src="https://img.shields.io/badge/%231409-open-238636?style=flat-square" alt="#1409 open"/></a><b><a href="https://github.com/tensorchord/Awesome-LLMOps">tensorchord/Awesome-LLMOps</a></b><br>★ 6k · Add QuantServe to Observability</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/NVIDIA/Model-Optimizer/pull/3557"><img align="right" src="https://img.shields.io/badge/%233557-open-238636?style=flat-square" alt="#3557 open"/></a><b><a href="https://github.com/NVIDIA/Model-Optimizer">NVIDIA/Model-Optimizer</a></b><br>★ 5.8k · Reject tvd_ce weights that zero or blow up the loss</td>
+<td width="50%" valign="top"><a href="https://github.com/NVIDIA/Model-Optimizer/pull/3557"><img align="right" src="https://img.shields.io/badge/%233557-open-238636?style=flat-square" alt="#3557 open"/></a><b><a href="https://github.com/NVIDIA/Model-Optimizer">NVIDIA/Model-Optimizer</a></b><br>★ 5.9k · Reject tvd_ce weights that zero or blow up the loss</td>
 <td width="50%" valign="top"><a href="https://github.com/NVIDIA/cuml/pull/9022"><img align="right" src="https://img.shields.io/badge/%239022-open-238636?style=flat-square" alt="#9022 open"/></a><b><a href="https://github.com/NVIDIA/cuml">NVIDIA/cuml</a></b><br>★ 5.3k · Keep HDBSCAN nn_descent data on device when knn_n_clusters is 1</td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/kornia/kornia-rs/pull/1727"><img align="right" src="https://img.shields.io/badge/%231727-open-238636?style=flat-square" alt="#1727 open"/></a><b><a href="https://github.com/kornia/kornia-rs">kornia/kornia-rs</a></b><br>★ 779 · Apply_colormap_u8 in cuda-oxide, NVRTC fallback</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 240 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
+<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 243 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
 <td width="50%" valign="top"><a href="https://github.com/apache/tvm-tirx/pull/293"><img align="right" src="https://img.shields.io/badge/%23293-open-238636?style=flat-square" alt="#293 open"/></a><b><a href="https://github.com/apache/tvm-tirx">apache/tvm-tirx</a></b><br>★ 135 · Support bfloat16 in isinf and isfinite</td>
 </tr>
 <tr>
