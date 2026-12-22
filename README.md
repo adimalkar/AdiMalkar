@@ -84,7 +84,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 ## Open Source Contributions
 
 <!-- START_SECTION:contributions -->
-**47 merged** and **26 open** pull requests across 32 projects in 27 organizations — fixes and features in ML infrastructure, compilers, agent frameworks, and evaluation tooling.
+**48 merged** and **25 open** pull requests across 32 projects in 27 organizations — fixes and features in ML infrastructure, compilers, agent frameworks, and evaluation tooling.
 
 <table>
 <tr>
@@ -95,7 +95,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3Akornia%2Fkornia"><img align="right" src="https://img.shields.io/badge/12%20PRs-merged-8957e5?style=flat-square" alt="12 PRs merged"/></a><b><a href="https://github.com/kornia/kornia">kornia/kornia</a></b><br>★ 12.6k · Fixed PatchMix, RandomResizedCrop and rank errors; revived LoFTR CPU tests</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3Aopenchamber%2Fopenchamber"><img align="right" src="https://img.shields.io/badge/4%20PRs-merged-8957e5?style=flat-square" alt="4 PRs merged"/></a><b><a href="https://github.com/openchamber/openchamber">openchamber/openchamber</a></b><br>★ 13.9k · Let an approved extension open links in declared app URL schemes</td>
+<td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3Aopenchamber%2Fopenchamber"><img align="right" src="https://img.shields.io/badge/4%20PRs-merged-8957e5?style=flat-square" alt="4 PRs merged"/></a><b><a href="https://github.com/openchamber/openchamber">openchamber/openchamber</a></b><br>★ 14k · Let an approved extension open links in declared app URL schemes</td>
 <td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Aopen+repo%3ANVIDIA%2Fnumba-cuda-mlir"><img align="right" src="https://img.shields.io/badge/3%20PRs-open-238636?style=flat-square" alt="3 PRs open"/></a><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3ANVIDIA%2Fnumba-cuda-mlir"><img align="right" src="https://img.shields.io/badge/4%20PRs-merged-8957e5?style=flat-square" alt="4 PRs merged"/></a><b><a href="https://github.com/NVIDIA/numba-cuda-mlir">NVIDIA/numba-cuda-mlir</a></b><br>★ 81 · Float-to-bool conversion compares against zero instead of truncating</td>
 </tr>
 <tr>
@@ -115,47 +115,47 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/TensorBlock/awesome-mcp-servers/pull/8843"><img align="right" src="https://img.shields.io/badge/%238843-merged-8957e5?style=flat-square" alt="#8843 merged"/></a><b><a href="https://github.com/TensorBlock/awesome-mcp-servers">TensorBlock/awesome-mcp-servers</a></b><br>★ 1.5k · Add QuantServe MCP server (LLM shadow testing &amp; diff parity)</td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://github.com/kornia/kornia-rs/pull/1727"><img align="right" src="https://img.shields.io/badge/%231727-merged-8957e5?style=flat-square" alt="#1727 merged"/></a><b><a href="https://github.com/kornia/kornia-rs">kornia/kornia-rs</a></b><br>★ 779 · Apply_colormap_u8 in cuda-oxide, NVRTC fallback</td>
 <td width="50%" valign="top"><a href="https://github.com/NousResearch/hermes-agent/pull/132669"><img align="right" src="https://img.shields.io/badge/%23132669-open-238636?style=flat-square" alt="#132669 open"/></a><b><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></b><br>★ 275k · Show saved working directories in CLI session lists</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/punkpeye/awesome-mcp-servers/pull/22436"><img align="right" src="https://img.shields.io/badge/%2322436-open-238636?style=flat-square" alt="#22436 open"/></a><b><a href="https://github.com/punkpeye/awesome-mcp-servers">punkpeye/awesome-mcp-servers</a></b><br>★ 99.5k · Add adimalkar/quantserve MCP server under Monitoring</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://github.com/vllm-project/vllm/pull/58879"><img align="right" src="https://img.shields.io/badge/%2358879-open-238636?style=flat-square" alt="#58879 open"/></a><b><a href="https://github.com/vllm-project/vllm">vllm-project/vllm</a></b><br>★ 99.3k · Use the original context length for the mRoPE YaRN correction range</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/docling-project/docling/pull/5465"><img align="right" src="https://img.shields.io/badge/%235465-open-238636?style=flat-square" alt="#5465 open"/></a><b><a href="https://github.com/docling-project/docling">docling-project/docling</a></b><br>★ 72.3k · Read the HTML body of .msg files from the RTF body and add prefer_html</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://github.com/ray-project/ray/pull/69098"><img align="right" src="https://img.shields.io/badge/%2369098-open-238636?style=flat-square" alt="#69098 open"/></a><b><a href="https://github.com/ray-project/ray">ray-project/ray</a></b><br>★ 44.6k · Add runtime context ID queries to the C++ API</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/datalab-to/marker/pull/1192"><img align="right" src="https://img.shields.io/badge/%231192-open-238636?style=flat-square" alt="#1192 open"/></a><b><a href="https://github.com/datalab-to/marker">datalab-to/marker</a></b><br>★ 41.3k · Keep figures on text-layer pages in fast and balanced modes</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://github.com/stanfordnlp/dspy/pull/10275"><img align="right" src="https://img.shields.io/badge/%2310275-open-238636?style=flat-square" alt="#10275 open"/></a><b><a href="https://github.com/stanfordnlp/dspy">stanfordnlp/dspy</a></b><br>★ 39.6k · Reject the reserved trajectory output name in ReAct at construction time</td>
-<td width="50%" valign="top"><a href="https://github.com/rohitg00/agentmemory/pull/1987"><img align="right" src="https://img.shields.io/badge/%231987-open-238636?style=flat-square" alt="#1987 open"/></a><b><a href="https://github.com/rohitg00/agentmemory">rohitg00/agentmemory</a></b><br>★ 31k · Reject identifier and control-token entity names</td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://github.com/rohitg00/agentmemory/pull/1987"><img align="right" src="https://img.shields.io/badge/%231987-open-238636?style=flat-square" alt="#1987 open"/></a><b><a href="https://github.com/rohitg00/agentmemory">rohitg00/agentmemory</a></b><br>★ 31.1k · Reject identifier and control-token entity names</td>
 <td width="50%" valign="top"><a href="https://github.com/google/adk-python/pull/8119"><img align="right" src="https://img.shields.io/badge/%238119-open-238636?style=flat-square" alt="#8119 open"/></a><b><a href="https://github.com/google/adk-python">google/adk-python</a></b><br>★ 22.8k · Do not re-persist fast-forwarded outputs on resume</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/cockpit-project/cockpit/pull/23917"><img align="right" src="https://img.shields.io/badge/%2323917-open-238636?style=flat-square" alt="#23917 open"/></a><b><a href="https://github.com/cockpit-project/cockpit">cockpit-project/cockpit</a></b><br>★ 15.6k · Bridge: Close all subprocess pipes when closing the transport</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Aopen+repo%3Aapache%2Ftvm"><img align="right" src="https://img.shields.io/badge/2%20PRs-open-238636?style=flat-square" alt="2 PRs open"/></a><b><a href="https://github.com/apache/tvm">apache/tvm</a></b><br>★ 14k · Test bfloat16 Clip with NaN bounds</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/Jguer/yay/pull/3020"><img align="right" src="https://img.shields.io/badge/%233020-open-238636?style=flat-square" alt="#3020 open"/></a><b><a href="https://github.com/Jguer/yay">Jguer/yay</a></b><br>★ 13.9k · Pass --ignorearch only for bases the user accepted</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://github.com/ogx-ai/ogx/pull/7174"><img align="right" src="https://img.shields.io/badge/%237174-open-238636?style=flat-square" alt="#7174 open"/></a><b><a href="https://github.com/ogx-ai/ogx">ogx-ai/ogx</a></b><br>★ 8.5k · Open each MCP session in a task that owns its cancel scopes</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/tensorchord/Awesome-LLMOps/pull/1409"><img align="right" src="https://img.shields.io/badge/%231409-open-238636?style=flat-square" alt="#1409 open"/></a><b><a href="https://github.com/tensorchord/Awesome-LLMOps">tensorchord/Awesome-LLMOps</a></b><br>★ 6k · Add QuantServe to Observability</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://github.com/NVIDIA/Model-Optimizer/pull/3557"><img align="right" src="https://img.shields.io/badge/%233557-open-238636?style=flat-square" alt="#3557 open"/></a><b><a href="https://github.com/NVIDIA/Model-Optimizer">NVIDIA/Model-Optimizer</a></b><br>★ 5.9k · Reject tvd_ce weights that zero or blow up the loss</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/NVIDIA/cuml/pull/9022"><img align="right" src="https://img.shields.io/badge/%239022-open-238636?style=flat-square" alt="#9022 open"/></a><b><a href="https://github.com/NVIDIA/cuml">NVIDIA/cuml</a></b><br>★ 5.3k · Keep HDBSCAN nn_descent data on device when knn_n_clusters is 1</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://github.com/util-linux/util-linux/pull/4866"><img align="right" src="https://img.shields.io/badge/%234866-open-238636?style=flat-square" alt="#4866 open"/></a><b><a href="https://github.com/util-linux/util-linux">util-linux/util-linux</a></b><br>★ 3.3k · Lib/logindefs: read login.defs from /run and /usr/lib without libeconf</td>
-<td width="50%" valign="top"><a href="https://github.com/kornia/kornia-rs/pull/1727"><img align="right" src="https://img.shields.io/badge/%231727-open-238636?style=flat-square" alt="#1727 open"/></a><b><a href="https://github.com/kornia/kornia-rs">kornia/kornia-rs</a></b><br>★ 779 · Apply_colormap_u8 in cuda-oxide, NVRTC fallback</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 243 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
-<td width="50%" valign="top"><a href="https://github.com/apache/tvm-tirx/pull/293"><img align="right" src="https://img.shields.io/badge/%23293-open-238636?style=flat-square" alt="#293 open"/></a><b><a href="https://github.com/apache/tvm-tirx">apache/tvm-tirx</a></b><br>★ 135 · Support bfloat16 in isinf and isfinite</td>
+<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 258 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
+<td width="50%" valign="top"><a href="https://github.com/apache/tvm-tirx/pull/293"><img align="right" src="https://img.shields.io/badge/%23293-open-238636?style=flat-square" alt="#293 open"/></a><b><a href="https://github.com/apache/tvm-tirx">apache/tvm-tirx</a></b><br>★ 136 · Support bfloat16 in isinf and isfinite</td>
 </tr>
 <tr>
-<td colspan="2" align="center"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged"><img src="https://img.shields.io/badge/GitHub-All_47_merged_open_source_PRs-238636?style=for-the-badge&logo=github&logoColor=white" alt="All merged open source PRs" /></a></td>
+<td colspan="2" align="center"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged"><img src="https://img.shields.io/badge/GitHub-All_48_merged_open_source_PRs-238636?style=for-the-badge&logo=github&logoColor=white" alt="All merged open source PRs" /></a></td>
 </tr>
 </table>
 <!-- END_SECTION:contributions -->
