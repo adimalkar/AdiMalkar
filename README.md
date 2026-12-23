@@ -84,7 +84,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 ## Open Source Contributions
 
 <!-- START_SECTION:contributions -->
-**48 merged** and **25 open** pull requests across 32 projects in 27 organizations — fixes and features in ML infrastructure, compilers, agent frameworks, and evaluation tooling.
+**49 merged** and **25 open** pull requests across 32 projects in 27 organizations — fixes and features in ML infrastructure, compilers, agent frameworks, and evaluation tooling.
 
 <table>
 <tr>
@@ -104,19 +104,19 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/mlc-ai/xgrammar/pull/1008"><img align="right" src="https://img.shields.io/badge/%231008-open-238636?style=flat-square" alt="#1008 open"/></a><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3Amlc-ai%2Fxgrammar"><img align="right" src="https://img.shields.io/badge/2%20PRs-merged-8957e5?style=flat-square" alt="2 PRs merged"/></a><b><a href="https://github.com/mlc-ai/xgrammar">mlc-ai/xgrammar</a></b><br>★ 2.1k · Resolved JSON Schema references through array indices for structured generation</td>
+<td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3Akornia%2Fkornia-rs"><img align="right" src="https://img.shields.io/badge/2%20PRs-merged-8957e5?style=flat-square" alt="2 PRs merged"/></a><b><a href="https://github.com/kornia/kornia-rs">kornia/kornia-rs</a></b><br>★ 780 · Lay VideoWriter frames out at GStreamer&#x27;s row stride</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/ml-explore/mlx/pull/4907"><img align="right" src="https://img.shields.io/badge/%234907-merged-8957e5?style=flat-square" alt="#4907 merged"/></a><b><a href="https://github.com/ml-explore/mlx">ml-explore/mlx</a></b><br>★ 29.6k · Fix checkpoint backward scheduling for chunked recurrences</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://github.com/huggingface/sentence-transformers/pull/4519"><img align="right" src="https://img.shields.io/badge/%234519-merged-8957e5?style=flat-square" alt="#4519 merged"/></a><b><a href="https://github.com/huggingface/sentence-transformers">huggingface/sentence-transformers</a></b><br>★ 19.4k · Keep every token when token embeddings come without an attention mask</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/Arize-ai/phoenix/pull/15683"><img align="right" src="https://img.shields.io/badge/%2315683-merged-8957e5?style=flat-square" alt="#15683 merged"/></a><b><a href="https://github.com/Arize-ai/phoenix">Arize-ai/phoenix</a></b><br>★ 12.8k · Kept Anthropic and Bedrock tool choice and strict settings in the playground and evals</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://github.com/cupy/cupy/pull/10558"><img align="right" src="https://img.shields.io/badge/%2310558-open-238636?style=flat-square" alt="#10558 open"/></a><a href="https://github.com/cupy/cupy/pull/10469"><img align="right" src="https://img.shields.io/badge/%2310469-merged-8957e5?style=flat-square" alt="#10469 merged"/></a><b><a href="https://github.com/cupy/cupy">cupy/cupy</a></b><br>★ 12.5k · Return query_ball_point results in the shape of the query points</td>
-<td width="50%" valign="top"><a href="https://github.com/TensorBlock/awesome-mcp-servers/pull/8843"><img align="right" src="https://img.shields.io/badge/%238843-merged-8957e5?style=flat-square" alt="#8843 merged"/></a><b><a href="https://github.com/TensorBlock/awesome-mcp-servers">TensorBlock/awesome-mcp-servers</a></b><br>★ 1.5k · Add QuantServe MCP server (LLM shadow testing &amp; diff parity)</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/kornia/kornia-rs/pull/1727"><img align="right" src="https://img.shields.io/badge/%231727-merged-8957e5?style=flat-square" alt="#1727 merged"/></a><b><a href="https://github.com/kornia/kornia-rs">kornia/kornia-rs</a></b><br>★ 779 · Apply_colormap_u8 in cuda-oxide, NVRTC fallback</td>
-<td width="50%" valign="top"><a href="https://github.com/NousResearch/hermes-agent/pull/132669"><img align="right" src="https://img.shields.io/badge/%23132669-open-238636?style=flat-square" alt="#132669 open"/></a><b><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></b><br>★ 275k · Show saved working directories in CLI session lists</td>
+<td width="50%" valign="top"><a href="https://github.com/TensorBlock/awesome-mcp-servers/pull/8843"><img align="right" src="https://img.shields.io/badge/%238843-merged-8957e5?style=flat-square" alt="#8843 merged"/></a><b><a href="https://github.com/TensorBlock/awesome-mcp-servers">TensorBlock/awesome-mcp-servers</a></b><br>★ 1.5k · Add QuantServe MCP server (LLM shadow testing &amp; diff parity)</td>
+<td width="50%" valign="top"><a href="https://github.com/NousResearch/hermes-agent/pull/132669"><img align="right" src="https://img.shields.io/badge/%23132669-open-238636?style=flat-square" alt="#132669 open"/></a><b><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></b><br>★ 276k · Show saved working directories in CLI session lists</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/punkpeye/awesome-mcp-servers/pull/22436"><img align="right" src="https://img.shields.io/badge/%2322436-open-238636?style=flat-square" alt="#22436 open"/></a><b><a href="https://github.com/punkpeye/awesome-mcp-servers">punkpeye/awesome-mcp-servers</a></b><br>★ 99.5k · Add adimalkar/quantserve MCP server under Monitoring</td>
@@ -151,11 +151,11 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/util-linux/util-linux/pull/4866"><img align="right" src="https://img.shields.io/badge/%234866-open-238636?style=flat-square" alt="#4866 open"/></a><b><a href="https://github.com/util-linux/util-linux">util-linux/util-linux</a></b><br>★ 3.3k · Lib/logindefs: read login.defs from /run and /usr/lib without libeconf</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 265 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
+<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 269 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
 <td width="50%" valign="top"><a href="https://github.com/apache/tvm-tirx/pull/293"><img align="right" src="https://img.shields.io/badge/%23293-open-238636?style=flat-square" alt="#293 open"/></a><b><a href="https://github.com/apache/tvm-tirx">apache/tvm-tirx</a></b><br>★ 136 · Support bfloat16 in isinf and isfinite</td>
 </tr>
 <tr>
-<td colspan="2" align="center"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged"><img src="https://img.shields.io/badge/GitHub-All_48_merged_open_source_PRs-238636?style=for-the-badge&logo=github&logoColor=white" alt="All merged open source PRs" /></a></td>
+<td colspan="2" align="center"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged"><img src="https://img.shields.io/badge/GitHub-All_49_merged_open_source_PRs-238636?style=for-the-badge&logo=github&logoColor=white" alt="All merged open source PRs" /></a></td>
 </tr>
 </table>
 <!-- END_SECTION:contributions -->
