@@ -84,7 +84,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 ## Open Source Contributions
 
 <!-- START_SECTION:contributions -->
-**49 merged** and **25 open** pull requests across 32 projects in 27 organizations — fixes and features in ML infrastructure, compilers, agent frameworks, and evaluation tooling.
+**49 merged** and **26 open** pull requests across 32 projects in 27 organizations — fixes and features in ML infrastructure, compilers, agent frameworks, and evaluation tooling.
 
 <table>
 <tr>
@@ -96,7 +96,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3Aopenchamber%2Fopenchamber"><img align="right" src="https://img.shields.io/badge/4%20PRs-merged-8957e5?style=flat-square" alt="4 PRs merged"/></a><b><a href="https://github.com/openchamber/openchamber">openchamber/openchamber</a></b><br>★ 14k · Let an approved extension open links in declared app URL schemes</td>
-<td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Aopen+repo%3ANVIDIA%2Fnumba-cuda-mlir"><img align="right" src="https://img.shields.io/badge/3%20PRs-open-238636?style=flat-square" alt="3 PRs open"/></a><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3ANVIDIA%2Fnumba-cuda-mlir"><img align="right" src="https://img.shields.io/badge/4%20PRs-merged-8957e5?style=flat-square" alt="4 PRs merged"/></a><b><a href="https://github.com/NVIDIA/numba-cuda-mlir">NVIDIA/numba-cuda-mlir</a></b><br>★ 81 · Float-to-bool conversion compares against zero instead of truncating</td>
+<td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Aopen+repo%3ANVIDIA%2Fnumba-cuda-mlir"><img align="right" src="https://img.shields.io/badge/3%20PRs-open-238636?style=flat-square" alt="3 PRs open"/></a><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3ANVIDIA%2Fnumba-cuda-mlir"><img align="right" src="https://img.shields.io/badge/4%20PRs-merged-8957e5?style=flat-square" alt="4 PRs merged"/></a><b><a href="https://github.com/NVIDIA/numba-cuda-mlir">NVIDIA/numba-cuda-mlir</a></b><br>★ 82 · Float-to-bool conversion compares against zero instead of truncating</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Amerged+repo%3Afivetran%2Fgreat_expectations"><img align="right" src="https://img.shields.io/badge/3%20PRs-merged-8957e5?style=flat-square" alt="3 PRs merged"/></a><b><a href="https://github.com/fivetran/great_expectations">fivetran/great_expectations</a></b><br>★ 12k · Serialized infinite Decimals instead of raising; type-checked 8 excluded test modules</td>
@@ -112,7 +112,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/Arize-ai/phoenix/pull/15683"><img align="right" src="https://img.shields.io/badge/%2315683-merged-8957e5?style=flat-square" alt="#15683 merged"/></a><b><a href="https://github.com/Arize-ai/phoenix">Arize-ai/phoenix</a></b><br>★ 12.8k · Kept Anthropic and Bedrock tool choice and strict settings in the playground and evals</td>
-<td width="50%" valign="top"><a href="https://github.com/cupy/cupy/pull/10558"><img align="right" src="https://img.shields.io/badge/%2310558-open-238636?style=flat-square" alt="#10558 open"/></a><a href="https://github.com/cupy/cupy/pull/10469"><img align="right" src="https://img.shields.io/badge/%2310469-merged-8957e5?style=flat-square" alt="#10469 merged"/></a><b><a href="https://github.com/cupy/cupy">cupy/cupy</a></b><br>★ 12.5k · Return query_ball_point results in the shape of the query points</td>
+<td width="50%" valign="top"><a href="https://github.com/pulls?q=is%3Apr+author%3Aadimalkar+-user%3Aadimalkar+-user%3Ahiringfleet+is%3Aopen+repo%3Acupy%2Fcupy"><img align="right" src="https://img.shields.io/badge/2%20PRs-open-238636?style=flat-square" alt="2 PRs open"/></a><a href="https://github.com/cupy/cupy/pull/10469"><img align="right" src="https://img.shields.io/badge/%2310469-merged-8957e5?style=flat-square" alt="#10469 merged"/></a><b><a href="https://github.com/cupy/cupy">cupy/cupy</a></b><br>★ 12.5k · Add choice, shuffle and permutation to Generator</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/TensorBlock/awesome-mcp-servers/pull/8843"><img align="right" src="https://img.shields.io/badge/%238843-merged-8957e5?style=flat-square" alt="#8843 merged"/></a><b><a href="https://github.com/TensorBlock/awesome-mcp-servers">TensorBlock/awesome-mcp-servers</a></b><br>★ 1.5k · Add QuantServe MCP server (LLM shadow testing &amp; diff parity)</td>
@@ -123,7 +123,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/vllm-project/vllm/pull/58879"><img align="right" src="https://img.shields.io/badge/%2358879-open-238636?style=flat-square" alt="#58879 open"/></a><b><a href="https://github.com/vllm-project/vllm">vllm-project/vllm</a></b><br>★ 99.4k · Use the original context length for the mRoPE YaRN correction range</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/docling-project/docling/pull/5465"><img align="right" src="https://img.shields.io/badge/%235465-open-238636?style=flat-square" alt="#5465 open"/></a><b><a href="https://github.com/docling-project/docling">docling-project/docling</a></b><br>★ 72.3k · Read the HTML body of .msg files from the RTF body and add prefer_html</td>
+<td width="50%" valign="top"><a href="https://github.com/docling-project/docling/pull/5465"><img align="right" src="https://img.shields.io/badge/%235465-open-238636?style=flat-square" alt="#5465 open"/></a><b><a href="https://github.com/docling-project/docling">docling-project/docling</a></b><br>★ 72.4k · Read the HTML body of .msg files from the RTF body and add prefer_html</td>
 <td width="50%" valign="top"><a href="https://github.com/ray-project/ray/pull/69098"><img align="right" src="https://img.shields.io/badge/%2369098-open-238636?style=flat-square" alt="#69098 open"/></a><b><a href="https://github.com/ray-project/ray">ray-project/ray</a></b><br>★ 44.6k · Add runtime context ID queries to the C++ API</td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/util-linux/util-linux/pull/4866"><img align="right" src="https://img.shields.io/badge/%234866-open-238636?style=flat-square" alt="#4866 open"/></a><b><a href="https://github.com/util-linux/util-linux">util-linux/util-linux</a></b><br>★ 3.3k · Lib/logindefs: read login.defs from /run and /usr/lib without libeconf</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 269 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
+<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 273 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
 <td width="50%" valign="top"><a href="https://github.com/apache/tvm-tirx/pull/293"><img align="right" src="https://img.shields.io/badge/%23293-open-238636?style=flat-square" alt="#293 open"/></a><b><a href="https://github.com/apache/tvm-tirx">apache/tvm-tirx</a></b><br>★ 136 · Support bfloat16 in isinf and isfinite</td>
 </tr>
 <tr>
