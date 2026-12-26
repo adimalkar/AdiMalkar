@@ -127,7 +127,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/ray-project/ray/pull/69098"><img align="right" src="https://img.shields.io/badge/%2369098-open-238636?style=flat-square" alt="#69098 open"/></a><b><a href="https://github.com/ray-project/ray">ray-project/ray</a></b><br>★ 44.6k · Add runtime context ID queries to the C++ API</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/datalab-to/marker/pull/1192"><img align="right" src="https://img.shields.io/badge/%231192-open-238636?style=flat-square" alt="#1192 open"/></a><b><a href="https://github.com/datalab-to/marker">datalab-to/marker</a></b><br>★ 41.3k · Keep figures on text-layer pages in fast and balanced modes</td>
+<td width="50%" valign="top"><a href="https://github.com/datalab-to/marker/pull/1192"><img align="right" src="https://img.shields.io/badge/%231192-open-238636?style=flat-square" alt="#1192 open"/></a><b><a href="https://github.com/datalab-to/marker">datalab-to/marker</a></b><br>★ 41.4k · Keep figures on text-layer pages in fast and balanced modes</td>
 <td width="50%" valign="top"><a href="https://github.com/stanfordnlp/dspy/pull/10275"><img align="right" src="https://img.shields.io/badge/%2310275-open-238636?style=flat-square" alt="#10275 open"/></a><b><a href="https://github.com/stanfordnlp/dspy">stanfordnlp/dspy</a></b><br>★ 39.7k · Reject the reserved trajectory output name in ReAct at construction time</td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/util-linux/util-linux/pull/4866"><img align="right" src="https://img.shields.io/badge/%234866-open-238636?style=flat-square" alt="#4866 open"/></a><b><a href="https://github.com/util-linux/util-linux">util-linux/util-linux</a></b><br>★ 3.3k · Lib/logindefs: read login.defs from /run and /usr/lib without libeconf</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 304 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
+<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 310 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
 <td width="50%" valign="top"><a href="https://github.com/apache/tvm-tirx/pull/293"><img align="right" src="https://img.shields.io/badge/%23293-open-238636?style=flat-square" alt="#293 open"/></a><b><a href="https://github.com/apache/tvm-tirx">apache/tvm-tirx</a></b><br>★ 137 · Support bfloat16 in isinf and isfinite</td>
 </tr>
 <tr>
