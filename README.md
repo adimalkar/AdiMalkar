@@ -116,7 +116,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/TensorBlock/awesome-mcp-servers/pull/8843"><img align="right" src="https://img.shields.io/badge/%238843-merged-8957e5?style=flat-square" alt="#8843 merged"/></a><b><a href="https://github.com/TensorBlock/awesome-mcp-servers">TensorBlock/awesome-mcp-servers</a></b><br>★ 1.5k · Add QuantServe MCP server (LLM shadow testing &amp; diff parity)</td>
-<td width="50%" valign="top"><a href="https://github.com/NousResearch/hermes-agent/pull/132669"><img align="right" src="https://img.shields.io/badge/%23132669-open-238636?style=flat-square" alt="#132669 open"/></a><b><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></b><br>★ 276k · Show saved working directories in CLI session lists</td>
+<td width="50%" valign="top"><a href="https://github.com/NousResearch/hermes-agent/pull/132669"><img align="right" src="https://img.shields.io/badge/%23132669-open-238636?style=flat-square" alt="#132669 open"/></a><b><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></b><br>★ 277k · Show saved working directories in CLI session lists</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/vllm-project/vllm/pull/58879"><img align="right" src="https://img.shields.io/badge/%2358879-open-238636?style=flat-square" alt="#58879 open"/></a><b><a href="https://github.com/vllm-project/vllm">vllm-project/vllm</a></b><br>★ 99.7k · Use the original context length for the mRoPE YaRN correction range</td>
@@ -132,7 +132,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/rohitg00/agentmemory/pull/1987"><img align="right" src="https://img.shields.io/badge/%231987-open-238636?style=flat-square" alt="#1987 open"/></a><b><a href="https://github.com/rohitg00/agentmemory">rohitg00/agentmemory</a></b><br>★ 31.1k · Reject identifier and control-token entity names</td>
-<td width="50%" valign="top"><a href="https://github.com/google/adk-python/pull/8119"><img align="right" src="https://img.shields.io/badge/%238119-open-238636?style=flat-square" alt="#8119 open"/></a><b><a href="https://github.com/google/adk-python">google/adk-python</a></b><br>★ 22.8k · Do not re-persist fast-forwarded outputs on resume</td>
+<td width="50%" valign="top"><a href="https://github.com/google/adk-python/pull/8119"><img align="right" src="https://img.shields.io/badge/%238119-open-238636?style=flat-square" alt="#8119 open"/></a><b><a href="https://github.com/google/adk-python">google/adk-python</a></b><br>★ 22.9k · Do not re-persist fast-forwarded outputs on resume</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/cockpit-project/cockpit/pull/23917"><img align="right" src="https://img.shields.io/badge/%2323917-open-238636?style=flat-square" alt="#23917 open"/></a><b><a href="https://github.com/cockpit-project/cockpit">cockpit-project/cockpit</a></b><br>★ 15.6k · Bridge: Close all subprocess pipes when closing the transport</td>
@@ -151,7 +151,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/util-linux/util-linux/pull/4866"><img align="right" src="https://img.shields.io/badge/%234866-open-238636?style=flat-square" alt="#4866 open"/></a><b><a href="https://github.com/util-linux/util-linux">util-linux/util-linux</a></b><br>★ 3.3k · Lib/logindefs: read login.defs from /run and /usr/lib without libeconf</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 321 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
+<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 326 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
 <td width="50%" valign="top"><a href="https://github.com/apache/tvm-tirx/pull/293"><img align="right" src="https://img.shields.io/badge/%23293-open-238636?style=flat-square" alt="#293 open"/></a><b><a href="https://github.com/apache/tvm-tirx">apache/tvm-tirx</a></b><br>★ 137 · Support bfloat16 in isinf and isfinite</td>
 </tr>
 <tr>
