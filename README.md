@@ -111,7 +111,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/ml-explore/mlx/pull/4907"><img align="right" src="https://img.shields.io/badge/%234907-merged-8957e5?style=flat-square" alt="#4907 merged"/></a><b><a href="https://github.com/ml-explore/mlx">ml-explore/mlx</a></b><br>★ 29.7k · Fix checkpoint backward scheduling for chunked recurrences</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/huggingface/sentence-transformers/pull/4519"><img align="right" src="https://img.shields.io/badge/%234519-merged-8957e5?style=flat-square" alt="#4519 merged"/></a><b><a href="https://github.com/huggingface/sentence-transformers">huggingface/sentence-transformers</a></b><br>★ 19.4k · Keep every token when token embeddings come without an attention mask</td>
+<td width="50%" valign="top"><a href="https://github.com/huggingface/sentence-transformers/pull/4519"><img align="right" src="https://img.shields.io/badge/%234519-merged-8957e5?style=flat-square" alt="#4519 merged"/></a><b><a href="https://github.com/huggingface/sentence-transformers">huggingface/sentence-transformers</a></b><br>★ 19.5k · Keep every token when token embeddings come without an attention mask</td>
 <td width="50%" valign="top"><a href="https://github.com/Arize-ai/phoenix/pull/15683"><img align="right" src="https://img.shields.io/badge/%2315683-merged-8957e5?style=flat-square" alt="#15683 merged"/></a><b><a href="https://github.com/Arize-ai/phoenix">Arize-ai/phoenix</a></b><br>★ 12.9k · Kept Anthropic and Bedrock tool choice and strict settings in the playground and evals</td>
 </tr>
 <tr>
@@ -131,7 +131,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/datalab-to/marker/pull/1192"><img align="right" src="https://img.shields.io/badge/%231192-open-238636?style=flat-square" alt="#1192 open"/></a><b><a href="https://github.com/datalab-to/marker">datalab-to/marker</a></b><br>★ 41.4k · Keep figures on text-layer pages in fast and balanced modes</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/stanfordnlp/dspy/pull/10275"><img align="right" src="https://img.shields.io/badge/%2310275-open-238636?style=flat-square" alt="#10275 open"/></a><b><a href="https://github.com/stanfordnlp/dspy">stanfordnlp/dspy</a></b><br>★ 39.9k · Reject the reserved trajectory output name in ReAct at construction time</td>
+<td width="50%" valign="top"><a href="https://github.com/stanfordnlp/dspy/pull/10275"><img align="right" src="https://img.shields.io/badge/%2310275-open-238636?style=flat-square" alt="#10275 open"/></a><b><a href="https://github.com/stanfordnlp/dspy">stanfordnlp/dspy</a></b><br>★ 40k · Reject the reserved trajectory output name in ReAct at construction time</td>
 <td width="50%" valign="top"><a href="https://github.com/google/adk-python/pull/8119"><img align="right" src="https://img.shields.io/badge/%238119-open-238636?style=flat-square" alt="#8119 open"/></a><b><a href="https://github.com/google/adk-python">google/adk-python</a></b><br>★ 22.9k · Do not re-persist fast-forwarded outputs on resume</td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@ AI contract-intelligence platform with **hybrid retrieval** (pgvector + PostgreS
 <td width="50%" valign="top"><a href="https://github.com/util-linux/util-linux/pull/4866"><img align="right" src="https://img.shields.io/badge/%234866-open-238636?style=flat-square" alt="#4866 open"/></a><b><a href="https://github.com/util-linux/util-linux">util-linux/util-linux</a></b><br>★ 3.3k · Lib/logindefs: read login.defs from /run and /usr/lib without libeconf</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 390 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
+<td width="50%" valign="top"><a href="https://github.com/microsoft/onnxruntime/pull/32703"><img align="right" src="https://img.shields.io/badge/%2332703-open-238636?style=flat-square" alt="#32703 open"/></a><b><a href="https://github.com/microsoft/onnxruntime">microsoft/onnxruntime</a></b><br>★ 398 · Reconnect the producer edge when DivMulFusion substitutes the Mul&#x27;s input</td>
 <td width="50%" valign="top"><a href="https://github.com/apache/tvm-tirx/pull/293"><img align="right" src="https://img.shields.io/badge/%23293-open-238636?style=flat-square" alt="#293 open"/></a><b><a href="https://github.com/apache/tvm-tirx">apache/tvm-tirx</a></b><br>★ 138 · Support bfloat16 in isinf and isfinite</td>
 </tr>
 <tr>
